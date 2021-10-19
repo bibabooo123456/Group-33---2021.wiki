@@ -1,0 +1,205 @@
+# Welcome to the bibabooo123456.github.io wiki!
+
+## Introductio
+This is our agile project , our group is (no. 33) ,
+
+## Stakeholder register
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stakeholder register</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h1 id="stakeholder-register">stakeholder register</h1>
+<p>In this table, we as group (33) had completed our stakeholder register for proposed e-commerce website.</p>
+
+<table>
+<thead>
+<tr>
+<th>stakeholder register</th>
+<th>Title</th>
+<th>Role</th>
+<th>Power(H/L)</th>
+<th>Interest(H/L)</th>
+<th>Requirements</th>
+<th>Communication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Showly</td>
+<td>External Manager</td>
+<td>Sponsor</td>
+<td>H</td>
+<td>H</td>
+<td>When we receiving orders, the systerm shall take customers orders within 2 seconds</td>
+<td>Weekly via email, Wechat</td>
+</tr>
+<tr>
+<td>Violet</td>
+<td>Senior Developer</td>
+<td>Developer</td>
+<td>L</td>
+<td>H</td>
+<td>Owning software development certificates, responsible for major software development and maintenance</td>
+<td>Wechat</td>
+</tr>
+<tr>
+<td>Avocado</td>
+<td>CEO</td>
+<td>Developer</td>
+<td>L</td>
+<td>H</td>
+<td>Responsible for daily maintenance and support team for normal operation and assisting senior developer to develop systerm</td>
+<td>Wechat</td>
+</tr>
+<tr>
+<td>Red</td>
+<td>Accountant</td>
+<td>Developer</td>
+<td>L</td>
+<td>L</td>
+<td>Perform financial management and evaluate project expenditures</td>
+<td>Wechat</td>
+</tr>
+</tbody>
+</table></div>
+</body>
+
+</html>
+
+## Persona
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>You Lemei</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h2 id="you-lemei">You Lemei</h2>
+<p><img src="https://i.loli.net/2021/09/26/aUHZT9SvWp5Chz4.png" alt="屏幕截图 2021-09-25 141936.png"></p>
+<p>Age：23<br>
+Occupation：Entrepreneur<br>
+Status：Single<br>
+Location：Shanghai<br>
+Job title：CEO<br>
+Highest level of education：Graduate student<br>
+Annual income：3,000,000</p>
+<hr>
+<hr>
+<p><strong>Motivations:</strong><br>
+Incentive：Dream<br>
+Achievement：Prove<br>
+Power：Imagination, capital</p>
+<hr>
+<p><strong>Goals:</strong><br>
+Build my own company and brand on my own and make achievements within a decade.<br>
+<strong>Frustrations:</strong><br>
+Partnership with others in the process of entrepreneurship is prone to conflict of interest, personality differences, different decisions, different concepts.Initial entrepreneurial experience is shallow.</p>
+</div>
+</body>
+
+</html>
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wang Xiaoming</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h2 id="wang-xiaoming">Wang Xiaoming</h2>
+<p><img src="https://i.loli.net/2021/09/26/EJPe3kvY7BZrbgt.png" alt="屏幕截图 2021-09-25 133335.png"></p>
+<p>Age：35<br>
+Occupation：IT<br>
+Status：Single<br>
+Location：Hangzhou<br>
+Job title：Software engineer<br>
+Highest level of education：PhD student<br>
+Annual income：300,000</p>
+<hr>
+<hr>
+<p><strong>Motivations:</strong><br>
+Incentive：Dream<br>
+Achievement：Growth<br>
+Power：Skills</p>
+<hr>
+<p><strong>Goals:</strong><br>
+Perfect completion of customer demand, to ensure the smooth operation of the project, so that both sides win-win cooperation.<br>
+<strong>Frustrations:</strong><br>
+As the market approaches saturation, innovation is needed to create greater core competitiveness.There had been a failure to plan the time properly.</p>
+</div>
+</body>
+
+</html>
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zhao Xuejun</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h2 id="zhao-xuejun">Zhao Xuejun</h2>
+<p><img src="https://i.loli.net/2021/09/26/WCpB3wLfEnJjUbT.jpg" alt="微信图片_20210926195958.jpg"></p>
+<p>Age：50<br>
+Occupation：Teacher<br>
+Status：Single<br>
+Location：Beijing<br>
+Job title：Headmaster<br>
+Highest level of education：PhD student<br>
+Annual income：300,000</p>
+<hr>
+<hr>
+<p><strong>Motivations:</strong><br>
+Incentive：Education<br>
+Achievement：Grades<br>
+Power：Manage</p>
+<hr>
+<p><strong>Goals:</strong><br>
+Better management of schools, systematic out of all kinds of school information.<br>
+<strong>Frustrations:</strong><br>
+With the development of science and technology, scientific management and operation is a necessity for schools. The school system needs to keep pace with the times.</p>
+</div>
+</body>
+
+</html>
+
+## Recource list
+
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resource Needs</title>
+  <link rel="stylesheet" href="https://stackedit.io/style.css" />
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><p>Table：Resource needs for our e-commerce project.<br>
+<img src="https://i.loli.net/2021/09/28/4z9QW35bvtHapSR.png" alt="屏幕截图 2021-09-28 151309.png"></p>
+</div>
+</body>
+
+</html>
