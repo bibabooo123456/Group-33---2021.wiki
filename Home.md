@@ -203,3 +203,8 @@ With the development of science and technology, scientific management and operat
 </body>
 
 </html>
+
+## Gantt chart
+
+## Risk registerr
+[Risk register](https://github.com/Fkkkkx/e-shopping3.git)
