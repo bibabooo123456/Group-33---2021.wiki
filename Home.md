@@ -208,3 +208,14 @@ With the development of science and technology, scientific management and operat
 
 ## Risk registerr
 [Risk register](https://github.com/bibabooo123456/Group-33---2021/blob/b99fcca4d3bb0a6a4c437f905d683478db46ead8/risk_register%20%20Group33.docx)
+
+| **ID** | **Date raised** | **Risk description** | **Likelihood of the risk occurring** | **Impact if the risk occurs** | **Severity**| **Owner** | **Mitigating action**_Actions to mitigate the risk e.g. reduce the likelihood._ | **Status** | **Useful resources** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [13-10-2021] | Project purpose and need is not well-defined. | Medium | *Low* | **Medium**| Project Sponsor | Complete a business case if not already provided and ensure purpose is well defined on Project Charter and PID. | Open| [**https://www.stakeholdermap.com/project-templates/business-case-template.html**](https://www.stakeholdermap.com/project-templates/business-case-template.html) |
+| 2 | [26-10-2021] | User interface is not friendly | High| **High**| High| UX designers | UX designers will implement interface design workshops for software developers to identify the usability concept. | Open||
+| 3 | [26-10-2021] | Design is not robust | Low| **Medium**| High| Software developers | Strengthen web design and follow-up maintenance. | Open||
+| 4 | [26-10-2021] | Real time performance shortfalls | Medium | **Low**| Medium| Software developers | Simulation; Benchmarking; Modelling; Prototyping; Instrumentation; Tuning. | Open||
+| 5 | [26-10-2021] | Unrealistic timetables and budgets | Low| **Low**| Medium| Accountant| Detailed multi-source cost and schedule estimates; Design cost; Incremental development; Software reuse; Ask for a scrub. | Open||
+| 6 | [26-10-2021] | Continuing stream of requirements changes | Medium| **Low**| Medium| UX designersSoftware developers | High change threshold; Information hiding; Incremental development (defer changes to later increments). | Open||
+| 7 | [26-10-2021] | Personnel shortfalls | Low| **Medium**| Medium| Project manager | Staffing with top talent; Job matching; Team building; Key-personnel agreement; Training; Prescheduling key people. | Open||
+| 8 | [26-10-2021] | Developing the wrong user interface | Low| **High** | High| Software developer
