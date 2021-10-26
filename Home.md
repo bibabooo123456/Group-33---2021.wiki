@@ -1,8 +1,7 @@
 # Welcome to the Group-22---2021 wiki!
 
-## Introductio
+## Introduction
 This is our agile project , our group is (no. 33) ,
-
 ## Stakeholder register
 
 <!DOCTYPE html>
@@ -82,7 +81,7 @@ This is our agile project , our group is (no. 33) ,
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>You Lemei</title>
+
   <link rel="stylesheet" href="https://stackedit.io/style.css" />
 </head>
 
@@ -118,7 +117,7 @@ Partnership with others in the process of entrepreneurship is prone to conflict 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Wang Xiaoming</title>
+
   <link rel="stylesheet" href="https://stackedit.io/style.css" />
 </head>
 
@@ -154,7 +153,7 @@ As the market approaches saturation, innovation is needed to create greater core
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Zhao Xuejun</title>
+
   <link rel="stylesheet" href="https://stackedit.io/style.css" />
 </head>
 
