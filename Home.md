@@ -1,4 +1,4 @@
-# Welcome to the bibabooo123456.github.io wiki!
+[Risk register](risk_register  Group33.docx)# Welcome to the bibabooo123456.github.io wiki!
 
 ## Introductio
 This is our agile project , our group is (no. 33) ,
@@ -207,4 +207,4 @@ With the development of science and technology, scientific management and operat
 ## Gantt chart
 
 ## Risk registerr
-[Risk register](https://github.com/Fkkkkx/e-shopping3.git)
+[Risk register](risk_register  Group33.docx)
