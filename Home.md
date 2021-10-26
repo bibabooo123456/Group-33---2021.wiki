@@ -205,6 +205,7 @@ With the development of science and technology, scientific management and operat
 </html>
 
 ## Gantt chart
+[Gantt chart](https://github.com/bibabooo123456/Group-33---2021/blob/540c2bb821faff47691457d3f6c8af0ef018f6de/Agile%20Gantt%20chart%20(1).xlsx)
 
 ## Risk registerr
 [Risk register](https://github.com/bibabooo123456/Group-33---2021/blob/b99fcca4d3bb0a6a4c437f905d683478db46ead8/risk_register%20%20Group33.docx)
