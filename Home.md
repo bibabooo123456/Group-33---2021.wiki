@@ -218,4 +218,4 @@ With the development of science and technology, scientific management and operat
 | 5 | [26-10-2021] | Unrealistic timetables and budgets | Low| **Low**| Medium| Accountant| Detailed multi-source cost and schedule estimates; Design cost; Incremental development; Software reuse; Ask for a scrub. | Open||
 | 6 | [26-10-2021] | Continuing stream of requirements changes | Medium| **Low**| Medium| UX designersSoftware developers | High change threshold; Information hiding; Incremental development (defer changes to later increments). | Open||
 | 7 | [26-10-2021] | Personnel shortfalls | Low| **Medium**| Medium| Project manager | Staffing with top talent; Job matching; Team building; Key-personnel agreement; Training; Prescheduling key people. | Open||
-| 8 | [26-10-2021] | Developing the wrong user interface | Low| **High** | High| Software developer
+| 8 | [26-10-2021] | Developing the wrong user interface | Low| **High** | High| Software developer | Prototyping; Scenarios; Task analysis; User characterization (functionality, style, workload). | Open||
