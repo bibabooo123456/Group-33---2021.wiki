@@ -1,4 +1,4 @@
-[Risk register](risk_register  Group33.docx)# Welcome to the bibabooo123456.github.io wiki!
+# Welcome to the bibabooo123456.github.io wiki!
 
 ## Introductio
 This is our agile project , our group is (no. 33) ,
@@ -207,4 +207,4 @@ With the development of science and technology, scientific management and operat
 ## Gantt chart
 
 ## Risk registerr
-[Risk register](risk_register  Group33.docx)
+[Risk register](https://github.com/bibabooo123456/Group-33---2021/blob/b99fcca4d3bb0a6a4c437f905d683478db46ead8/risk_register%20%20Group33.docx)
