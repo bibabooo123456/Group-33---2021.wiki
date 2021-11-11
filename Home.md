@@ -79,13 +79,40 @@ This is our agile project , our group is No. 33
 
 # Persona
 
+</head>
+
+<body class="stackedit">
+  <div class="stackedit__html"><h2 id="wang-xiaoming">Wang Xiaoming</h2>
+<p><img src="https://i.loli.net/2021/09/26/EJPe3kvY7BZrbgt.png" alt="屏幕截图 2021-09-25 133335.png"></p>
+<p>Age：35<br>
+Occupation：IT<br>
+Status：Single<br>
+Location：Hangzhou<br>
+Job title：Software engineer<br>
+Highest level of education：PhD student<br>
+Annual income：300,000</p>
+<p><strong>Motivations:</strong><br>
+Incentive：Dream<br>
+Achievement：Growth<br>
+Power：Skills</p>
+<p><strong>requirement:</strong><br>
+Perfectly and perfectly complete the client’s needs and ensure the smooth operation of the project, so that both sides can work together for a win-win situation. Complete the customer’s needs, ensure the smooth operation of the project, so that both sides can work together for a win-win situation.</p>
+<p><strong>Goals:</strong><br>
+Perfect completion of customer demand, to ensure the smooth operation of the project, so that both sides win-win cooperation.</p>
+<p><strong>Frustrations:</strong><br>
+As the market approaches saturation, innovation is needed to create greater core competitiveness.There had been a failure to plan the time properly.</p>
+</div>
+</body>
+
+</html>
+
 <!DOCTYPE html>
 <html>
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <title>You Lemei</title>
   <link rel="stylesheet" href="https://stackedit.io/style.css" />
 </head>
 
@@ -99,16 +126,15 @@ Location：Shanghai<br>
 Job title：CEO<br>
 Highest level of education：Graduate student<br>
 Annual income：3,000,000</p>
-<hr>
-<hr>
 <p><strong>Motivations:</strong><br>
 Incentive：Dream<br>
 Achievement：Prove<br>
 Power：Imagination, capital</p>
-<hr>
+<p><strong>requirement:</strong><br>
+Innovative, able to form a brand effect</p>
 <p><strong>Goals:</strong><br>
-Build my own company and brand on my own and make achievements within a decade.<br>
-<strong>Frustrations:</strong><br>
+Build my own company and brand on my own and make achievements within a decade.</p>
+<p><strong>Frustrations:</strong><br>
 Partnership with others in the process of entrepreneurship is prone to conflict of interest, personality differences, different decisions, different concepts.Initial entrepreneurial experience is shallow.</p>
 </div>
 </body>
@@ -121,43 +147,7 @@ Partnership with others in the process of entrepreneurship is prone to conflict 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <link rel="stylesheet" href="https://stackedit.io/style.css" />
-</head>
-
-<body class="stackedit">
-  <div class="stackedit__html"><h2 id="wang-xiaoming">Wang Xiaoming</h2>
-<p><img src="https://i.loli.net/2021/09/26/EJPe3kvY7BZrbgt.png" alt="屏幕截图 2021-09-25 133335.png"></p>
-<p>Age：35<br>
-Occupation：IT<br>
-Status：Single<br>
-Location：Hangzhou<br>
-Job title：Software engineer<br>
-Highest level of education：PhD student<br>
-Annual income：300,000</p>
-<hr>
-<hr>
-<p><strong>Motivations:</strong><br>
-Incentive：Dream<br>
-Achievement：Growth<br>
-Power：Skills</p>
-<hr>
-<p><strong>Goals:</strong><br>
-Perfect completion of customer demand, to ensure the smooth operation of the project, so that both sides win-win cooperation.<br>
-<strong>Frustrations:</strong><br>
-As the market approaches saturation, innovation is needed to create greater core competitiveness.There had been a failure to plan the time properly.</p>
-</div>
-</body>
-
-</html>
-
-<!DOCTYPE html>
-<html>
-
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <title>Zhao Xuejun</title>
   <link rel="stylesheet" href="https://stackedit.io/style.css" />
 </head>
 
@@ -171,41 +161,22 @@ Location：Beijing<br>
 Job title：Headmaster<br>
 Highest level of education：PhD student<br>
 Annual income：300,000</p>
-<hr>
-<hr>
 <p><strong>Motivations:</strong><br>
 Incentive：Education<br>
 Achievement：Grades<br>
 Power：Manage</p>
-<hr>
+<p><strong>requirement:</strong><br>
+Can ensure the orderly teaching and learning, adding some functions to the original.</p>
 <p><strong>Goals:</strong><br>
-Better management of schools, systematic out of all kinds of school information.<br>
-<strong>Frustrations:</strong><br>
+Better management of schools, systematic out of all kinds of school information.</p>
+<p><strong>Frustrations:</strong><br>
 With the development of science and technology, scientific management and operation is a necessity for schools. The school system needs to keep pace with the times.</p>
 </div>
 </body>
 
 </html>
 
-## Recource list
 
-<!DOCTYPE html>
-<html>
-
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resource Needs</title>
-  <link rel="stylesheet" href="https://stackedit.io/style.css" />
-</head>
-
-<body class="stackedit">
-  <div class="stackedit__html"><p>Table：Resource needs for our e-commerce project.<br>
-<img src="https://i.loli.net/2021/09/28/4z9QW35bvtHapSR.png" alt="屏幕截图 2021-09-28 151309.png"></p>
-</div>
-</body>
-
-</html>
 
 ## Gantt chart
 [Gantt chart](https://github.com/bibabooo123456/Group-33---2021/blob/main/Agile%20Gantt%20chart%20(1).xlsx)
